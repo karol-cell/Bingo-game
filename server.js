@@ -72,4 +72,5 @@ io.on("connection", (socket) => {
   });
 });
 
-server.listen(3000, () => console.log("Server running on http://localhost:3000"));
+const PORT = process.env.PORT || 3000; // Railway sets process.env.PORT
+server.listen(PORT, () => console.log(`Server running on port ${PORT}`));
